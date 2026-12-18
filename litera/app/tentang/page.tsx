@@ -13,7 +13,9 @@ export default function TentangPage() {
         aria-label="Ruang baca perpustakaan yang nyaman"
         />
 
-        <div className="about-copy"></div>
+        <div className="about-copy">
+            <h2>Lebih dari Sekadar Perpustakaan</h2>
+        </div>
     </section>
     
 }
