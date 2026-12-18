@@ -27,7 +27,7 @@ function CatalogCard({
     <h2>{book.title}</h2>
     <p>{book.author}</p>
     <button className="catalog-detail-link" onClick={() => onSelect(book)} type="button">
-
+    Lihat detail <span aria-hidden="true">→</span>
     </div>
     </article>
 }
