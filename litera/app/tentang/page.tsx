@@ -6,5 +6,8 @@ export default function TentangPage() {
     <LibraryPage
     title="Tentang LITERA"
     description="Ruang baca digital yang membuka akses pengetahuan untuk semua."
-    )
+>
+    <section className="about-section about-page-section">
+        
+    </section>
 }
