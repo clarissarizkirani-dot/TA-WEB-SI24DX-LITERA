@@ -9,4 +9,6 @@ function CatalogCard({
     book,
     onSelect,
 }: {
+    book: Book;
+    onSelect: (book: Book) => void;
 })
