@@ -53,4 +53,5 @@ export default function KatalogPage() {
 
     fetch(`/api/v1/books?${params.toString()}`)
     .then((response) => {
+    if (!response.ok) throw new Error("Katalog buku gagal dimuat.");
 }
