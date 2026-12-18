@@ -19,6 +19,10 @@ export default function TentangPage() {
             LITERA hadir untuk mendukung budaya membaca, meningkatkan literasi,
             dan membuka akses ilmu pengetahuan bagi semua kalangan.
           </p>
+          <p>
+            Jelajahi koleksi, temukan bacaan baru, dan kelola aktivitas membaca
+            melalui satu layanan perpustakaan digital.
+          </p>
         </div>
     </section>
     
