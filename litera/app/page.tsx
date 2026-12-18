@@ -34,6 +34,6 @@ return (
   <Logo />
   <nav className="main-nav" aria-label="Navigasi utama">
   <a className="active" href="#beranda">Beranda</a>
-
+  <a href="/katalog">Katalog Buku</a>
 )
 
