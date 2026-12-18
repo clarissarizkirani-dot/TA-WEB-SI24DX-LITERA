@@ -23,7 +23,7 @@ function CatalogCard({
     unoptimized
     />
     <div className="catalog-card-info">
-        
+    <span className="catalog-category">{book.category}</span>
     </div>
     </article>
 }
