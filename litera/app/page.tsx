@@ -58,4 +58,5 @@ return (
   <button type="submit">Cari Buku</button>
   <div className="hero-buttons">
   <a className="button button-primary" href="/katalog">Jelajahi Katalog <span>→</span></a>
+  <a className="button button-outline" href="/auth?mode=register"><span>♙</span> Daftar sebagai Anggota</a>
 
