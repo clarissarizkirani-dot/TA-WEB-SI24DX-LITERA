@@ -14,4 +14,7 @@ function CatalogCard({
 }) {
     return (
     <article className="catalog-card"></article>
+    <Image
+    className="catalog-art"
+    />
 }
