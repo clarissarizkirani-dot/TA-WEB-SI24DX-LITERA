@@ -47,5 +47,5 @@ return (
   <section className="hero">
 <div className="hero-inner">
 <div className="hero-copy">
-  
+  <p className="eyebrow">RUANG BACA UNTUK SEMUA</p>
 </div>
