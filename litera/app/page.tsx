@@ -50,3 +50,7 @@ return (
   <p className="eyebrow">RUANG BACA UNTUK SEMUA</p>
   <h1>Temukan Pengetahuan.<br />Jelajahi Dunia.</h1>
 </div>
+  <p className="hero-description">
+    LITERA adalah platform perpustakaan digital yang mempermudah<br className="desktop-break" />
+    Anda mencari katalog buku dan mengakses berbagai sumber ilmu.
+  </p>
