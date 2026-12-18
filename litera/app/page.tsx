@@ -18,6 +18,6 @@ function BookCover({ book, compact = false }: { book: Book; compact?: boolean })
 return (
   <Image>
   className={`book-cover ${covers[book.cover] ?? "cover-default"}${compact ? " compact" : ""}`}
-
+  src={`/images/books/${book.cover}.svg`}
   </Image>
 )
