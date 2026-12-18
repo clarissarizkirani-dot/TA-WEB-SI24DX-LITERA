@@ -24,6 +24,7 @@ function CatalogCard({
     />
     <div className="catalog-card-info">
     <span className="catalog-category">{book.category}</span>
+    <h2>{book.title}</h2>
     </div>
     </article>
 }
