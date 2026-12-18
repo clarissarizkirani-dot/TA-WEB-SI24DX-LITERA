@@ -6,3 +6,5 @@ export const metadata: Metadata = {
   description:
     "Temukan pengetahuan dan jelajahi dunia melalui katalog perpustakaan digital LITERA.",
 };
+
+export default function RootLayout({})
