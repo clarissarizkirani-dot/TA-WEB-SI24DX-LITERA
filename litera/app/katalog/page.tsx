@@ -6,45 +6,45 @@ import { useEffect, useState } from "react";
 import type { Book } from "@/services/book.service";
 
 function CatalogCard({
-    book,
-    onSelect,
+  book,
+  onSelect,
 }: {
-    book: Book;
-    onSelect: (book: Book) => void;
+  book: Book;
+  onSelect: (book: Book) => void;
 }) {
-    return (
+  return (
     <article className="catalog-card">
-    <Image
-    className="catalog-art"
-    src={`/images/books/${book.cover}.svg`}
-    alt={`Sampul buku ${book.title}`}
-    width={240}   
-    height={320}
-    unoptimized
-    />
-    <div className="catalog-card-info">
-    <span className="catalog-category">{book.category}</span>
-    <h2>{book.title}</h2>
-    <p>{book.author}</p>
-    <button className="catalog-detail-link" onClick={() => onSelect(book)} type="button">
-    Lihat detail <span aria-hidden="true">→</span>
-    </button>
-    </div>
+      <Image
+        className="catalog-art"
+        src={`/images/books/${book.cover}.svg`}
+        alt={`Sampul buku ${book.title}`}
+        width={240}
+        height={320}
+        unoptimized
+      />
+      <div className="catalog-card-info">
+        <span className="catalog-category">{book.category}</span>
+        <h2>{book.title}</h2>
+        <p>{book.author}</p>
+        <button className="catalog-detail-link" onClick={() => onSelect(book)} type="button">
+          Lihat detail <span aria-hidden="true">→</span>
+        </button>
+      </div>
     </article>
-    )
+  );
 }
 
 export default function KatalogPage() {
-    const [books, setBooks] = useState<Book[]>([]);
-    const [allBooks, setAllBooks] = useState<Book[]>([]);
-    const [query, setQuery] = useState("");
-    const [submittedQuery, setSubmittedQuery] = useState("");
-    const [selectedCategory, setSelectedCategory] = useState("");
-    const [selectedBook, setSelectedBook] = useState<Book | null>(null);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState("");
+  const [books, setBooks] = useState<Book[]>([]);
+  const [allBooks, setAllBooks] = useState<Book[]>([]);
+  const [query, setQuery] = useState("");
+  const [submittedQuery, setSubmittedQuery] = useState("");
+  const [selectedCategory, setSelectedCategory] = useState("");
+  const [selectedBook, setSelectedBook] = useState<Book | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
-    useEffect(() => {}
+  useEffect(() => {
     const params = new URLSearchParams();
     if (submittedQuery) params.set("q", submittedQuery);
     if (selectedCategory) params.set("category", selectedCategory);
@@ -52,22 +52,24 @@ export default function KatalogPage() {
     setError("");
 
     fetch(`/api/v1/books?${params.toString()}`)
-    .then((response) => {
-    if (!response.ok) throw new Error("Katalog buku gagal dimuat.");
-    return response.json();
-})
-    .then((data: { books: Book[] }) => {
-    setBooks(data.books);
-    if (!submittedQuery && !selectedCategory) setAllBooks(data.books);
-
-})
-    .catch((cause: unknown) => {
-    console.error(cause);
-    setError("Katalog buku gagal dimuat. Silakan coba kembali.");
-    })  
-
-    .finally(() => setLoading(false));
+      .then((response) => {
+        if (!response.ok) throw new Error("Katalog buku gagal dimuat.");
+        return response.json();
+      })
+      .then((data: { books: Book[] }) => {
+        setBooks(data.books);
+        if (!submittedQuery && !selectedCategory) setAllBooks(data.books);
+      })
+      .catch((cause: unknown) => {
+        console.error(cause);
+        setError("Katalog buku gagal dimuat. Silakan coba kembali.");
+      })
+      .finally(() => setLoading(false));
   }, [submittedQuery, selectedCategory]);
+
+  const categories = Array.from(
+    new Set(allBooks.flatMap((book) => [book.category, ...(book.tags ?? [])])),
+  ).sort();
 
   return (
     <main className="workspace-page">
@@ -87,7 +89,3 @@ export default function KatalogPage() {
           <h1>Katalog Buku</h1>
           <p>Temukan bacaan berikutnya dari koleksi pilihan LITERA.</p>
         </div>
-        <form
-
-})
-
