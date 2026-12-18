@@ -13,7 +13,7 @@ function CatalogCard({
     onSelect: (book: Book) => void;
 }) {
     return (
-    <article className="catalog-card"></article>
+    <article className="catalog-card">
     <Image
     className="catalog-art"
     src={`/images/books/${book.cover}.svg`}
@@ -22,4 +22,5 @@ function CatalogCard({
     height={320}
     unoptimized
     />
+    </article>
 }
