@@ -1,3 +1,4 @@
 import Link from "next/link";
 import { LibraryPage } from "@/components/books/library-pages";
 
+export default function TentangPage() {}
