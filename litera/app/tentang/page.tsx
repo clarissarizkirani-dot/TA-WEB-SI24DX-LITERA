@@ -12,6 +12,8 @@ export default function TentangPage() {
         role="img"
         aria-label="Ruang baca perpustakaan yang nyaman"
         />
+
+        <div className="about-copy"></div>
     </section>
     
 }
