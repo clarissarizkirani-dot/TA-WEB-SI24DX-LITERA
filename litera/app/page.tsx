@@ -36,5 +36,10 @@ return (
   <a className="active" href="#beranda">Beranda</a>
   <a href="/katalog">Katalog Buku</a>
   <a href="/tentang">Tentang LITERA</a>
+
+  </nav>
+  <div className="header-actions">
+
+
 )
 
