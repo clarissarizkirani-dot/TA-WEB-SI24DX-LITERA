@@ -57,6 +57,6 @@ export default function KatalogPage() {
     return response.json();
 })
     .then((data: { books: Book[] }) => {
-    
+    setBooks(data.books);
 })
 
