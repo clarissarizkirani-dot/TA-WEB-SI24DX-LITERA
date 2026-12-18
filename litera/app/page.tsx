@@ -54,3 +54,6 @@ return (
     LITERA adalah platform perpustakaan digital yang mempermudah<br className="desktop-break" />
     Anda mencari katalog buku dan mengakses berbagai sumber ilmu.
   </p>
+
+  <button type="submit">Cari Buku</button>
+
