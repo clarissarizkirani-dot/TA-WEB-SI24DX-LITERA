@@ -16,5 +16,6 @@ function CatalogCard({
     <article className="catalog-card"></article>
     <Image
     className="catalog-art"
+    src={`/images/books/${book.cover}.svg`}
     />
 }
