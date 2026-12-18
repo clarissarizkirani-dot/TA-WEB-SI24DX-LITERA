@@ -7,4 +7,6 @@ import type { Book } from "@/services/book.service";
 
 function CatalogCard({
     book,
+    onSelect,
+}: {
 })
