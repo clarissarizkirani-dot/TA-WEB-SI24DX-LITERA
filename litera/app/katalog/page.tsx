@@ -48,4 +48,5 @@ export default function KatalogPage() {
     const params = new URLSearchParams();
     if (submittedQuery) params.set("q", submittedQuery);
     if (selectedCategory) params.set("category", selectedCategory);
+    setLoading(true);
 }
