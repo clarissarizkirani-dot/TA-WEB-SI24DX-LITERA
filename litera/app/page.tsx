@@ -30,6 +30,6 @@ return (
   return (
   <main id="beranda">
   <header className="site-header">
-
+ <div className="header-inner"></div>
 )
 
