@@ -21,5 +21,6 @@ return (
   src={`/images/books/${book.cover}.svg`}
   alt={`Sampul buku ${book.title}`}
   width={240}
+  height={320}
   </Image>
 )
