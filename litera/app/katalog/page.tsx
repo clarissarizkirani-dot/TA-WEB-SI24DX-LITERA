@@ -35,5 +35,6 @@ function CatalogCard({
 }
 
 export default function KatalogPage() {
-    
+    const [books, setBooks] = useState<Book[]>([]);
+
 }
