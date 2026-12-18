@@ -15,3 +15,6 @@ const benefits = [
 const covers: Record<string, string> = {
 }
 function BookCover({ book, compact = false }: { book: Book; compact?: boolean }) {
+return (
+  
+)
