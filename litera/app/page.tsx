@@ -57,4 +57,5 @@ return (
 
   <button type="submit">Cari Buku</button>
   <div className="hero-buttons">
+  <a className="button button-primary" href="/katalog">Jelajahi Katalog <span>→</span></a>
 
