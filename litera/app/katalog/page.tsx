@@ -13,4 +13,5 @@ function CatalogCard({
     onSelect: (book: Book) => void;
 }) {
     return (
+    <article className="catalog-card"></article>
 }
