@@ -41,6 +41,7 @@ return (
   <div className="header-actions">
   <a className="search-icon" href="#pencarian" aria-label="Cari buku">⌕</a>
   <a className="button button-outline button-small" href="/auth?mode=login">Login</a>
+  <a className="button button-primary button-small" href="/auth?mode=register">Daftar</a>
 
 
 )
