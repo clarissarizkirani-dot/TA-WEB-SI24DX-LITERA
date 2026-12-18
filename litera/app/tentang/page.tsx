@@ -5,5 +5,6 @@ export default function TentangPage() {
     return (
     <LibraryPage
     title="Tentang LITERA"
+    description="Ruang baca digital yang membuka akses pengetahuan untuk semua."
     )
 }
