@@ -69,5 +69,25 @@ export default function KatalogPage() {
     .finally(() => setLoading(false));
   }, [submittedQuery, selectedCategory]);
 
+  return (
+    <main className="workspace-page">
+      <header className="workspace-header">
+        <Link className="workspace-brand" href="/">LITERA</Link>
+        <nav aria-label="Navigasi LITERA">
+          <Link href="/">Beranda</Link>
+          <Link href="/katalog" aria-current="page">Katalog Buku</Link>
+          <Link href="/tentang">Tentang LITERA</Link>
+          <Link href="/auth?mode=login">Login</Link>
+          <Link href="/auth?mode=register">Daftar</Link>
+        </nav>
+      </header>
+      <div className="workspace-content">
+        <div className="workspace-heading">
+          <p className="workspace-eyebrow">LITERA DIGITAL LIBRARY</p>
+          <h1>Katalog Buku</h1>
+          <p>Temukan bacaan berikutnya dari koleksi pilihan LITERA.</p>
+        </div>
+        <form
+
 })
 
