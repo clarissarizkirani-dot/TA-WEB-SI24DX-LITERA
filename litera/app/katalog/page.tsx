@@ -59,5 +59,8 @@ export default function KatalogPage() {
     .then((data: { books: Book[] }) => {
     setBooks(data.books);
     if (!submittedQuery && !selectedCategory) setAllBooks(data.books);
+
+})
+    .catch((cause: unknown) => {
 })
 
