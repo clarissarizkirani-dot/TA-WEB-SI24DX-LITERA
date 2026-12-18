@@ -3,6 +3,7 @@ import { LibraryPage } from "@/components/books/library-pages";
 
 export default function TentangPage() {
     return (
-        
+    <LibraryPage
+    title="Tentang LITERA"
     )
 }
