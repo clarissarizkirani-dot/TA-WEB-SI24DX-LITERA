@@ -4,3 +4,4 @@ import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import type { Book } from "@/services/book.service";
 
+const categories = []
