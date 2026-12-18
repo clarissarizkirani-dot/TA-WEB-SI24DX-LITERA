@@ -33,7 +33,7 @@ return (
  <div className="header-inner"></div>
   <Logo />
   <nav className="main-nav" aria-label="Navigasi utama">
-
+  <a className="active" href="#beranda">Beranda</a>
 
 )
 
