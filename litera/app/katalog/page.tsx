@@ -22,5 +22,8 @@ function CatalogCard({
     height={320}
     unoptimized
     />
+    <div className="catalog-card-info">
+        
+    </div>
     </article>
 }
