@@ -39,6 +39,7 @@ return (
 
   </nav>
   <div className="header-actions">
+  <a className="search-icon" href="#pencarian" aria-label="Cari buku">⌕</a>
 
 
 )
