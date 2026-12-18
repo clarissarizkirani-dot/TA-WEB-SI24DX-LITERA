@@ -20,5 +20,6 @@ function CatalogCard({
     alt={`Sampul buku ${book.title}`}
     width={240}   
     height={320}
+    unoptimized
     />
 }
