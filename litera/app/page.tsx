@@ -17,6 +17,7 @@ const covers: Record<string, string> = {
 function BookCover({ book, compact = false }: { book: Book; compact?: boolean }) {
 return (
   <Image>
-    
+  className={`book-cover ${covers[book.cover] ?? "cover-default"}${compact ? " compact" : ""}`}
+
   </Image>
 )
