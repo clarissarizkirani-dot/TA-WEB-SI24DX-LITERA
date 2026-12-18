@@ -3,4 +3,6 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "LITERA — Perpustakaan Digital",
-}
+  description:
+    "Temukan pengetahuan dan jelajahi dunia melalui katalog perpustakaan digital LITERA.",
+};
