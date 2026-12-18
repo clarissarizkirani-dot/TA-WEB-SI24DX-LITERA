@@ -48,4 +48,5 @@ return (
 <div className="hero-inner">
 <div className="hero-copy">
   <p className="eyebrow">RUANG BACA UNTUK SEMUA</p>
+  <h1>Temukan Pengetahuan.<br />Jelajahi Dunia.</h1>
 </div>
