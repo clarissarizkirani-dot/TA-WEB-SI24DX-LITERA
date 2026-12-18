@@ -45,4 +45,7 @@ return (
   </div>
   </header>
   <section className="hero">
-
+<div className="hero-inner">
+<div className="hero-copy">
+  
+</div>
