@@ -28,6 +28,12 @@ function CatalogCard({
     <p>{book.author}</p>
     <button className="catalog-detail-link" onClick={() => onSelect(book)} type="button">
     Lihat detail <span aria-hidden="true">→</span>
+    </button>
     </div>
     </article>
+    )
+}
+
+export default function KatalogPage() {
+    
 }
