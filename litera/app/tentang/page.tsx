@@ -10,6 +10,7 @@ export default function TentangPage() {
     <section className="about-section about-page-section">
         <div className="library-photo"
         role="img"
+        aria-label="Ruang baca perpustakaan yang nyaman"
         />
     </section>
     
