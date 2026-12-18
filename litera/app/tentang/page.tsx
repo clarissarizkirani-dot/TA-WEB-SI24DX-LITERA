@@ -23,6 +23,9 @@ export default function TentangPage() {
             Jelajahi koleksi, temukan bacaan baru, dan kelola aktivitas membaca
             melalui satu layanan perpustakaan digital.
           </p>
+          <Link className="button button-primary" href="/auth?mode=register">
+            Bergabung dengan LITERA <span>→</span>
+          </Link>
         </div>
     </section>
     
