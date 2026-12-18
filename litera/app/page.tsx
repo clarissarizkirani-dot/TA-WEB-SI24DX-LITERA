@@ -31,5 +31,9 @@ return (
   <main id="beranda">
   <header className="site-header">
  <div className="header-inner"></div>
+  <Logo />
+  <nav className="main-nav" aria-label="Navigasi utama">
+
+
 )
 
