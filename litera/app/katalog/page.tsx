@@ -49,4 +49,5 @@ export default function KatalogPage() {
     if (submittedQuery) params.set("q", submittedQuery);
     if (selectedCategory) params.set("category", selectedCategory);
     setLoading(true);
+    setError("");
 }
