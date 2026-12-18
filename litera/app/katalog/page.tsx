@@ -17,5 +17,6 @@ function CatalogCard({
     <Image
     className="catalog-art"
     src={`/images/books/${book.cover}.svg`}
+    alt={`Sampul buku ${book.title}`}   
     />
 }
