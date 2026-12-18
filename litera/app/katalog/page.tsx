@@ -41,4 +41,5 @@ export default function KatalogPage() {
     const [submittedQuery, setSubmittedQuery] = useState("");
     const [selectedCategory, setSelectedCategory] = useState("");
     const [selectedBook, setSelectedBook] = useState<Book | null>(null);
+    const [loading, setLoading] = useState(true);
 }
