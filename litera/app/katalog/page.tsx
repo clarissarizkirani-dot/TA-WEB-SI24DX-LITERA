@@ -55,4 +55,8 @@ export default function KatalogPage() {
     .then((response) => {
     if (!response.ok) throw new Error("Katalog buku gagal dimuat.");
     return response.json();
-}
+})
+    .then((data: { books: Book[] }) => {
+    
+})
+
