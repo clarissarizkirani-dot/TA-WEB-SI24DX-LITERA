@@ -16,12 +16,19 @@ const covers: Record<string, string> = {
 }
 function BookCover({ book, compact = false }: { book: Book; compact?: boolean }) {
 return (
-  <Image>
+  <Image
   className={`book-cover ${covers[book.cover] ?? "cover-default"}${compact ? " compact" : ""}`}
   src={`/images/books/${book.cover}.svg`}
   alt={`Sampul buku ${book.title}`}
   width={240}
   height={320}
   unoptimized
-  </Image>
-)
+  />
+  );
+}
+
+  return (
+  <main id="beranda">
+
+  )
+
