@@ -56,4 +56,5 @@ return (
   </p>
 
   <button type="submit">Cari Buku</button>
+  <div className="hero-buttons">
 
