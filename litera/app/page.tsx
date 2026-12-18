@@ -8,4 +8,9 @@ const categories = [
 
 ]
 
-const benefits = []
+const benefits = [
+
+]
+
+const covers: Record<string, string> = {
+}
