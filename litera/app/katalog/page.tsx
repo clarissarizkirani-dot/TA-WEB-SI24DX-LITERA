@@ -52,4 +52,5 @@ export default function KatalogPage() {
     setError("");
 
     fetch(`/api/v1/books?${params.toString()}`)
+    .then((response) => {
 }
