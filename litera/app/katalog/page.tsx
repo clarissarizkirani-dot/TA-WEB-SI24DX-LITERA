@@ -11,4 +11,6 @@ function CatalogCard({
 }: {
     book: Book;
     onSelect: (book: Book) => void;
-})
+}) {
+    return (
+}
