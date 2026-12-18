@@ -45,4 +45,5 @@ export default function KatalogPage() {
     const [error, setError] = useState("");
 
     useEffect(() => {}
+    const params = new URLSearchParams();
 }
