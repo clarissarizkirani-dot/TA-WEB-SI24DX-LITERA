@@ -19,5 +19,6 @@ return (
   <Image>
   className={`book-cover ${covers[book.cover] ?? "cover-default"}${compact ? " compact" : ""}`}
   src={`/images/books/${book.cover}.svg`}
+  alt={`Sampul buku ${book.title}`}
   </Image>
 )
