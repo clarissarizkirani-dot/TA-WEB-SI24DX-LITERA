@@ -8,9 +8,9 @@ export default function TentangPage() {
     description="Ruang baca digital yang membuka akses pengetahuan untuk semua."
 >
     <section className="about-section about-page-section">
-        <div className="library-photo">
-            
-        </div>
+        <div className="library-photo"
+        role="img"
+        />
     </section>
     
 }
