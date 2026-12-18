@@ -15,6 +15,10 @@ export default function TentangPage() {
 
         <div className="about-copy">
             <h2>Lebih dari Sekadar Perpustakaan</h2>
+            <p>
+            LITERA hadir untuk mendukung budaya membaca, meningkatkan literasi,
+            dan membuka akses ilmu pengetahuan bagi semua kalangan.
+          </p>
         </div>
     </section>
     
