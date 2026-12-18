@@ -5,4 +5,6 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Book } from "@/services/book.service";
 
-function CatalogCard({})
+function CatalogCard({
+    book,
+})
