@@ -50,4 +50,6 @@ export default function KatalogPage() {
     if (selectedCategory) params.set("category", selectedCategory);
     setLoading(true);
     setError("");
+
+    fetch(`/api/v1/books?${params.toString()}`)
 }
