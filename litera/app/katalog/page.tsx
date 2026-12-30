@@ -109,6 +109,7 @@ export default function KatalogPage() {
           <div className="catalog-filters" aria-label="Filter kategori buku"></div>
           <button
            aria-pressed={!selectedCategory}
+           className={!selectedCategory ? "selected" : ""}
         </div>
       </main>
     )
