@@ -78,6 +78,9 @@ export default function KatalogPage() {
           <nav aria-label="Navigasi LITERA">
           <Link href="/">Beranda</Link>
           <Link href="/katalog" aria-current="page">Katalog Buku</Link>
+          <Link href="/tentang">Tentang LITERA</Link>
+          <Link href="/auth?mode=login">Login</Link>
+          <Link href="/auth?mode=register">Daftar</Link>
           </nav>
         </header>
       </main>
