@@ -90,8 +90,9 @@ export default function KatalogPage() {
             <p>Temukan bacaan berikutnya dari koleksi pilihan LITERA.</p>
           </div>
           <form 
-          className="catalog-search">
-            
+          className="catalog-search"
+          onSubmit={(event) => {
+          >
           </form>
         </div>
       </main>
