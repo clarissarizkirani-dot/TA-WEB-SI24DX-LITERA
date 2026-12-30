@@ -77,6 +77,7 @@ export default function KatalogPage() {
           <Link className="workspace-brand" href="/">LITERA</Link>
           <nav aria-label="Navigasi LITERA">
           <Link href="/">Beranda</Link>
+          <Link href="/katalog" aria-current="page">Katalog Buku</Link>
           </nav>
         </header>
       </main>
