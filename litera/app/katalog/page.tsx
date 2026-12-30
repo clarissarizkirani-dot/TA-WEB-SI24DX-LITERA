@@ -123,6 +123,7 @@ export default function KatalogPage() {
              {categories.map((category) => (
               <button
               aria-pressed={selectedCategory === category}
+              className={selectedCategory === category ? "selected" : ""}
             }
         </div>
       </main>
