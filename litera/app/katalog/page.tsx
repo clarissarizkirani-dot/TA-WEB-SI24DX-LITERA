@@ -107,6 +107,8 @@ export default function KatalogPage() {
             <button type="submit">Cari buku</button>
           </form>
           <div className="catalog-filters" aria-label="Filter kategori buku"></div>
+          <button
+           aria-pressed={!selectedCategory}
         </div>
       </main>
     )
