@@ -114,6 +114,7 @@ export default function KatalogPage() {
               setSelectedBook(null);
               setSelectedCategory("");
               setQuery("");
+              setSubmittedQuery("");
             }
         </div>
       </main>
