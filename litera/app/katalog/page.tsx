@@ -86,6 +86,7 @@ export default function KatalogPage() {
         <div className="workspace-content">
           <div className="workspace-heading">
             <p className="workspace-eyebrow">LITERA DIGITAL LIBRARY</p>
+            <h1>Katalog Buku</h1>
           </div>
         </div>
       </main>
