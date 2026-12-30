@@ -142,6 +142,7 @@ export default function KatalogPage() {
            <p className="workspace-message">Memuat koleksi...</p>
         ) : error ? (
           <p className="workspace-message workspace-error">{error}</p>
+        ) : books.length ? (
       </main>
     )
    } 
