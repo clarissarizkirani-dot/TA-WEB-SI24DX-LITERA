@@ -83,6 +83,9 @@ export default function KatalogPage() {
           <Link href="/auth?mode=register">Daftar</Link>
           </nav>
         </header>
+        <div className="workspace-content">
+          
+        </div>
       </main>
     )
    } 
