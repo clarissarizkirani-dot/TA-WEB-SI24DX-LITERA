@@ -62,5 +62,7 @@ export default function KatalogPage() {
       .catch((cause: unknown) => {
         console.error(cause);
         setError("Katalog buku gagal dimuat. Silakan coba kembali.");
+      })
+      .finally(() => setLoading(false));
    }  
 }
