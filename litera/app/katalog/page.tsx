@@ -128,6 +128,7 @@ export default function KatalogPage() {
               onClick={() => {
                 setSelectedBook(null);
                 setSelectedCategory(category);
+                setQuery("");
             }
         </div>
       </main>
