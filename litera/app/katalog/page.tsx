@@ -112,6 +112,7 @@ export default function KatalogPage() {
            className={!selectedCategory ? "selected" : ""}
             onClick={() => {
               setSelectedBook(null);
+              setSelectedCategory("");
             }
         </div>
       </main>
