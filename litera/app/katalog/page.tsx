@@ -138,7 +138,7 @@ export default function KatalogPage() {
         </div>
 
         {selectedCategory && <p className="catalog-result-label">Kategori: {selectedCategory}</p>}
-
+        {loading ? (
       </main>
     )
    } 
