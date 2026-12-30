@@ -125,6 +125,7 @@ export default function KatalogPage() {
               aria-pressed={selectedCategory === category}
               className={selectedCategory === category ? "selected" : ""}
               key={category}
+              onClick={() => {
             }
         </div>
       </main>
