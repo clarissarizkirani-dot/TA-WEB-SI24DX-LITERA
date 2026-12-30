@@ -102,6 +102,7 @@ export default function KatalogPage() {
              aria-label="Cari buku"
              placeholder="Cari judul, penulis, atau kategori..."
              value={query}
+             onChange={(event) => setQuery(event.target.value)}
             />
           
           </form>
