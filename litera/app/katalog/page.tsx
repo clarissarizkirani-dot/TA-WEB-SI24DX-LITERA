@@ -134,7 +134,7 @@ export default function KatalogPage() {
               type="button"
             >{category}
             </button>
-            }
+          ))}
         </div>
       </main>
     )
