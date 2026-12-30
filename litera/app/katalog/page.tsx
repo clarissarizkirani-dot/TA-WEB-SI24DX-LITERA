@@ -141,6 +141,7 @@ export default function KatalogPage() {
         {loading ? (
            <p className="workspace-message">Memuat koleksi...</p>
         ) : error ? (
+          <p className="workspace-message workspace-error">{error}</p>
       </main>
     )
    } 
