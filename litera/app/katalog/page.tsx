@@ -35,57 +35,5 @@ function CatalogCard({
 }
 
 export default function KatalogPage() {
-  const [books, setBooks] = useState<Book[]>([]);
-  const [allBooks, setAllBooks] = useState<Book[]>([]);
-  const [query, setQuery] = useState("");
-  const [submittedQuery, setSubmittedQuery] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState("");
-  const [selectedBook, setSelectedBook] = useState<Book | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    const params = new URLSearchParams();
-    if (submittedQuery) params.set("q", submittedQuery);
-    if (selectedCategory) params.set("category", selectedCategory);
-    setLoading(true);
-    setError("");
-
-    fetch(`/api/v1/books?${params.toString()}`)
-      .then((response) => {
-        if (!response.ok) throw new Error("Katalog buku gagal dimuat.");
-        return response.json();
-      })
-      .then((data: { books: Book[] }) => {
-        setBooks(data.books);
-        if (!submittedQuery && !selectedCategory) setAllBooks(data.books);
-      })
-      .catch((cause: unknown) => {
-        console.error(cause);
-        setError("Katalog buku gagal dimuat. Silakan coba kembali.");
-      })
-      .finally(() => setLoading(false));
-  }, [submittedQuery, selectedCategory]);
-
-  const categories = Array.from(
-    new Set(allBooks.flatMap((book) => [book.category, ...(book.tags ?? [])])),
-  ).sort();
-
-  return (
-    <main className="workspace-page">
-      <header className="workspace-header">
-        <Link className="workspace-brand" href="/">LITERA</Link>
-        <nav aria-label="Navigasi LITERA">
-          <Link href="/">Beranda</Link>
-          <Link href="/katalog" aria-current="page">Katalog Buku</Link>
-          <Link href="/tentang">Tentang LITERA</Link>
-          <Link href="/auth?mode=login">Login</Link>
-          <Link href="/auth?mode=register">Daftar</Link>
-        </nav>
-      </header>
-      <div className="workspace-content">
-        <div className="workspace-heading">
-          <p className="workspace-eyebrow">LITERA DIGITAL LIBRARY</p>
-          <h1>Katalog Buku</h1>
-          <p>Temukan bacaan berikutnya dari koleksi pilihan LITERA.</p>
-        </div>
+  
+}
