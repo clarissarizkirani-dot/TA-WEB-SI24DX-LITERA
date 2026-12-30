@@ -95,6 +95,7 @@ export default function KatalogPage() {
             event.preventDefault();
             setSelectedBook(null);
             setSelectedCategory("");
+            setSubmittedQuery(query.trim());
           }
           >
           </form>
