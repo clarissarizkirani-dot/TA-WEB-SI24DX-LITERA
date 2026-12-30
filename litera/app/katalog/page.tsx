@@ -96,8 +96,11 @@ export default function KatalogPage() {
             setSelectedBook(null);
             setSelectedCategory("");
             setSubmittedQuery(query.trim());
-          }
+          }}
           >
+            <input
+            />
+          
           </form>
         </div>
       </main>
