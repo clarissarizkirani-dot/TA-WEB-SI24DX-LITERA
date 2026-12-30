@@ -89,6 +89,10 @@ export default function KatalogPage() {
             <h1>Katalog Buku</h1>
             <p>Temukan bacaan berikutnya dari koleksi pilihan LITERA.</p>
           </div>
+          <form 
+          className="catalog-search">
+            
+          </form>
         </div>
       </main>
     )
