@@ -99,6 +99,7 @@ export default function KatalogPage() {
           }}
           >
             <input
+             aria-label="Cari buku"
             />
           
           </form>
