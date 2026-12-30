@@ -72,7 +72,7 @@ export default function KatalogPage() {
 
 
     return (
-      
+      <main className="workspace-page"></main>
     )
    } 
 }
