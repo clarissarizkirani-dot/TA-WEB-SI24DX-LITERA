@@ -84,7 +84,9 @@ export default function KatalogPage() {
           </nav>
         </header>
         <div className="workspace-content">
-          
+          <div className="workspace-heading">
+            
+          </div>
         </div>
       </main>
     )
