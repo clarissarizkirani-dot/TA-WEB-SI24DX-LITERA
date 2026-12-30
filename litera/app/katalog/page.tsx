@@ -139,6 +139,7 @@ export default function KatalogPage() {
 
         {selectedCategory && <p className="catalog-result-label">Kategori: {selectedCategory}</p>}
         {loading ? (
+           <p className="workspace-message">Memuat koleksi...</p>
       </main>
     )
    } 
