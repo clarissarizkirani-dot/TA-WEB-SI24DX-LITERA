@@ -124,6 +124,7 @@ export default function KatalogPage() {
               <button
               aria-pressed={selectedCategory === category}
               className={selectedCategory === category ? "selected" : ""}
+              key={category}
             }
         </div>
       </main>
