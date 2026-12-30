@@ -120,6 +120,7 @@ export default function KatalogPage() {
              >
               Semua buku
              </button>
+             {categories.map((category) => (
             }
         </div>
       </main>
