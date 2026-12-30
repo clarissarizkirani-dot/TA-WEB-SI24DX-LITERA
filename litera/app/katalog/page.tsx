@@ -45,5 +45,6 @@ export default function KatalogPage() {
 
    useEffect(() => {
      const params = new URLSearchParams();
+      if (submittedQuery) params.set("q", submittedQuery);
    }
 }
