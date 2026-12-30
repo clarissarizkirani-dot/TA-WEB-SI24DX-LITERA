@@ -60,5 +60,6 @@ export default function KatalogPage() {
         if (!submittedQuery && !selectedCategory) setAllBooks(data.books);
       })
       .catch((cause: unknown) => {
+        console.error(cause);
    }  
 }
