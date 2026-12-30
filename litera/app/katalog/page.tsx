@@ -121,6 +121,8 @@ export default function KatalogPage() {
               Semua buku
              </button>
              {categories.map((category) => (
+              <button
+              aria-pressed={selectedCategory === category}
             }
         </div>
       </main>
