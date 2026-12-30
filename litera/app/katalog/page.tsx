@@ -92,6 +92,8 @@ export default function KatalogPage() {
           <form 
           className="catalog-search"
           onSubmit={(event) => {
+            event.preventDefault();
+          }
           >
           </form>
         </div>
