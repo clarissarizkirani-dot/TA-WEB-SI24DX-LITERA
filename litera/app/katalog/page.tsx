@@ -115,6 +115,8 @@ export default function KatalogPage() {
               setSelectedCategory("");
               setQuery("");
               setSubmittedQuery("");
+            }}
+             type="button"
             }
         </div>
       </main>
