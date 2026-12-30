@@ -100,6 +100,7 @@ export default function KatalogPage() {
           >
             <input
              aria-label="Cari buku"
+             placeholder="Cari judul, penulis, atau kategori..."
             />
           
           </form>
