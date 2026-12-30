@@ -94,6 +94,7 @@ export default function KatalogPage() {
           onSubmit={(event) => {
             event.preventDefault();
             setSelectedBook(null);
+            setSelectedCategory("");
           }
           >
           </form>
