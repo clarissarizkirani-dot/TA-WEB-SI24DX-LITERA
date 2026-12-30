@@ -42,4 +42,8 @@ export default function KatalogPage() {
    const [selectedCategory, setSelectedCategory] = useState("");
    const [selectedBook, setSelectedBook] = useState<Book | null>(null);
    const [error, setError] = useState("");
+
+   useEffect(() => {
+    
+   }
 }
