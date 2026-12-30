@@ -104,7 +104,7 @@ export default function KatalogPage() {
              value={query}
              onChange={(event) => setQuery(event.target.value)}
             />
-          
+            <button type="submit">Cari buku</button>
           </form>
         </div>
       </main>
