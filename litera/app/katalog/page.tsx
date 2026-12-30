@@ -64,5 +64,6 @@ export default function KatalogPage() {
         setError("Katalog buku gagal dimuat. Silakan coba kembali.");
       })
       .finally(() => setLoading(false));
-   }  
+    }, [submittedQuery, selectedCategory]);
+   } 
 }
