@@ -74,7 +74,7 @@ export default function KatalogPage() {
     return (
       <main className="workspace-page">
         <header className="workspace-header">
-          
+          <Link className="workspace-brand" href="/">LITERA</Link>
         </header>
       </main>
     )
