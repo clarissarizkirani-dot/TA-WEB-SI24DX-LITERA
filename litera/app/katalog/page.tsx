@@ -110,7 +110,9 @@ export default function KatalogPage() {
           <button
            aria-pressed={!selectedCategory}
            className={!selectedCategory ? "selected" : ""}
-            onClick={() => {}
+            onClick={() => {
+              setSelectedBook(null);
+            }
         </div>
       </main>
     )
