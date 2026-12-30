@@ -93,6 +93,7 @@ export default function KatalogPage() {
           className="catalog-search"
           onSubmit={(event) => {
             event.preventDefault();
+            setSelectedBook(null);
           }
           >
           </form>
