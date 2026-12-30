@@ -66,6 +66,7 @@ export default function KatalogPage() {
       .finally(() => setLoading(false));
     }, [submittedQuery, selectedCategory]);
 
-    const categories = Array.from()
+    const categories = Array.from(
+    new Set(allBooks.flatMap((book) => [book.category, ...(book.tags ?? [])])),
    } 
 }
