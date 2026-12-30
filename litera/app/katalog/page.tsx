@@ -65,5 +65,7 @@ export default function KatalogPage() {
       })
       .finally(() => setLoading(false));
     }, [submittedQuery, selectedCategory]);
+
+    const categories = Array.from()
    } 
 }
