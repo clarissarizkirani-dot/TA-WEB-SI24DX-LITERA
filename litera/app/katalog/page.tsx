@@ -117,6 +117,9 @@ export default function KatalogPage() {
               setSubmittedQuery("");
             }}
              type="button"
+             >
+              Semua buku
+             </button>
             }
         </div>
       </main>
