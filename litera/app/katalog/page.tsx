@@ -69,5 +69,10 @@ export default function KatalogPage() {
     const categories = Array.from(
     new Set(allBooks.flatMap((book) => [book.category, ...(book.tags ?? [])])),
     ).sort();
+
+
+    return (
+      
+    )
    } 
 }
