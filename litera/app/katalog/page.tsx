@@ -136,6 +136,9 @@ export default function KatalogPage() {
             </button>
           ))}
         </div>
+
+        {selectedCategory && <p className="catalog-result-label">Kategori: {selectedCategory}</p>}
+
       </main>
     )
    } 
