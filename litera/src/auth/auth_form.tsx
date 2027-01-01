@@ -47,6 +47,13 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
         setError(data.error ?? "Permintaan tidak berhasil. Silakan coba lagi.");
         return;
       }
-
+      const destination =
+        data.user.role === "admin"
+          ? "/admin"
+          : data.user.role === "staff"
+            ? "/staff"
+            : "/member/dashboard";
+      router.replace(destination);
+      router.refresh();
     }
 }
