@@ -21,6 +21,7 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
     const [submitting, setSubmitting] = useState(false);
 
     async function submit(event: FormEvent<HTMLFormElement>) {
-        
+    event.preventDefault();
+    setError("");
     }
 }
