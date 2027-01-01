@@ -14,4 +14,5 @@ const categories = [
   ["Teknologi Informasi", "⚙"],
   ["Sosial & Politik", "♟"],
   ["Sejarah", "⚘"],
+  ["Agama", "✧"],
 ]
