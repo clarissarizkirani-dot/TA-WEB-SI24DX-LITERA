@@ -16,4 +16,5 @@ const categories = [
   ["Sejarah", "⚘"],
   ["Agama", "✧"],
   ["Bahasa & Linguistik", "◎"],
+   ["Lainnya", "•••"],
 ]
