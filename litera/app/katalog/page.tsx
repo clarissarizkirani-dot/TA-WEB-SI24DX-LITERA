@@ -165,6 +165,7 @@ export default function KatalogPage() {
               <button
               className="catalog-detail-close"
               onClick={() => setSelectedBook(null)}
+              type="button"
               ></button>
              </div>
       </main>
