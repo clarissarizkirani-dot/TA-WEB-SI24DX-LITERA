@@ -5,4 +5,5 @@ export type Book = {
     category: string;
     tags?: string[]
     cover: string;
+    featured?: boolean;
 }
