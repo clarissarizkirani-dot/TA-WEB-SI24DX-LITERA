@@ -55,5 +55,19 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
             : "/member/dashboard";
       router.replace(destination);
       router.refresh();
+       } catch (cause) {
+      console.error("Authentication request failed:", cause);
+      setError("Tidak dapat terhubung ke server. Coba lagi sebentar.");
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  return (
+    <main className="auth-page">
+      <header className="auth-header">
+        <Link className="workspace-brand" href="/">LITERA</Link>
+        <Link href="/">Kembali ke beranda</Link>
+      </header>
     }
 }
