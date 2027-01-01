@@ -77,5 +77,74 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
             ? "Daftar untuk menjelajahi koleksi dan mengelola aktivitas membaca Anda."
             : "Masuk untuk melanjutkan perjalanan membaca Anda."}
         </p>
-    }
+        <form className="auth-form" onSubmit={submit}>
+          {isRegister && (
+            <label>
+              Nama lengkap
+              <input
+                autoComplete="name"
+                maxLength={80}
+                minLength={2}
+                onChange={(event) => setName(event.target.value)}
+                required
+                value={name}
+              />
+            </label>
+          )}
+          <label>
+            Email
+            <input
+              autoComplete="email"
+              onChange={(event) => setEmail(event.target.value)}
+              required
+              type="email"
+              value={email}
+            />
+          </label>
+          <label>
+            Kata sandi
+            <input
+              autoComplete={isRegister ? "new-password" : "current-password"}
+              maxLength={72}
+              minLength={8}
+              onChange={(event) => setPassword(event.target.value)}
+              required
+              type="password"
+              value={password}
+            />
+            {isRegister && <small>Gunakan minimal 8 karakter.</small>}
+          </label>
+          {isRegister && (
+            <label>
+              Konfirmasi kata sandi
+              <input
+                autoComplete="new-password"
+                maxLength={72}
+                minLength={8}
+                onChange={(event) => setConfirmPassword(event.target.value)}
+                required
+                type="password"
+                value={confirmPassword}
+              />
+            </label>
+          )}
+          {error && <p className="auth-error" role="alert">{error}</p>}
+          <button className="workspace-primary-button auth-submit" disabled={submitting} type="submit">
+            {submitting
+              ? "Memproses..."
+              : isRegister
+                ? "Daftar sebagai anggota"
+                : "Masuk"}
+          </button>
+        </form>
+        <p className="auth-switch">
+          {isRegister ? "Sudah punya akun?" : "Belum punya akun?"}{" "}
+          <Link href={`/auth?mode=${isRegister ? "login" : "register"}`}>
+            {isRegister ? "Masuk" : "Daftar sekarang"}
+          </Link>
+        </p>
+      </section>
+    </main>
+  );
 }
+  
