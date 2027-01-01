@@ -6,4 +6,5 @@ import type { Book } from "@/services/book.service";
 
 const categories = [
   ["Fiksi & Sastra", "▤"],
+  ["Pendidikan", "◆"],
 ]
