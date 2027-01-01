@@ -7,4 +7,8 @@ export type Book = {
     cover: string;
     featured?: boolean;
     badge?: string;
-}
+};
+
+export const books: Book[] = [
+    
+]
