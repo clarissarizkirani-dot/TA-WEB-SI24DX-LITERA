@@ -163,6 +163,7 @@ export default function KatalogPage() {
             />
              <div className="detail-copy">
               <button
+              className="catalog-detail-close"
               ></button>
              </div>
       </main>
