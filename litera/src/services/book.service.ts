@@ -3,5 +3,6 @@ export type Book = {
     title: string;
     author: string;
     category: string;
-    tags?: string[];
+    tags?: string[]
+    cover: string;
 }
