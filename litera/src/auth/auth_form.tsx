@@ -34,5 +34,12 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
         const response = await fetch(
              `/api/v1/auth/${isRegister ? "register" : "login"}`,
         {
+            method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(
+            isRegister ? { name, email, password } : { email, password },
+          ),
+        },
+      );
     }
 }
