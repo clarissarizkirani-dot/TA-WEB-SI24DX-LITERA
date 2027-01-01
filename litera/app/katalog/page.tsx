@@ -149,6 +149,8 @@ export default function KatalogPage() {
             ))}
           </div>
           ) : (
+          <p className="workspace-message">Buku tidak ditemukan. Coba kata kunci lain.</p>
+
       </main>
     )
    } 
