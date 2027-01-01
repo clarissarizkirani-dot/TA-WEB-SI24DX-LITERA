@@ -173,6 +173,7 @@ export default function KatalogPage() {
               <h2>{selectedBook.title}</h2>
               <p className="detail-author">Oleh {selectedBook.author}</p>
               <p>Buku ini tersedia dalam katalog LITERA. Hubungi petugas untuk informasi ketersediaan dan peminjaman.</p>
+              <div className="detail-actions"></div>
              </div>
       </main>
     )
