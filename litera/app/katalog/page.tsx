@@ -148,6 +148,7 @@ export default function KatalogPage() {
               <CatalogCard book={book} key={book.id} onSelect={setSelectedBook} />
             ))}
           </div>
+          ) : (
       </main>
     )
    } 
