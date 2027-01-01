@@ -9,6 +9,7 @@ export type Book = {
     badge?: string;
 };
 
-export const books: Book[] = [
-    
-]
+export const books: Book[] = [] 
+{
+    id: 1,
+}
