@@ -18,4 +18,5 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
     const [password, setPassword] = useState("");
     const [confirmPassword, setConfirmPassword] = useState("");
     const [error, setError] = useState("");
+    const [submitting, setSubmitting] = useState(false);
 }
