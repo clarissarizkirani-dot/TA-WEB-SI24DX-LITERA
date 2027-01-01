@@ -175,6 +175,7 @@ export default function KatalogPage() {
               <p>Buku ini tersedia dalam katalog LITERA. Hubungi petugas untuk informasi ketersediaan dan peminjaman.</p>
               <div className="detail-actions">
                 <Link className="workspace-primary-button" href="/auth?mode=login">Masuk sebagai anggota</Link>
+                <Link className="workspace-secondary-button" href="/katalog">Kembali ke katalog</Link>
               </div>
              </div>
       </main>
