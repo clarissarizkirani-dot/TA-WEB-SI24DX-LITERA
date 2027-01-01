@@ -6,4 +6,5 @@ import { useState, type FormEvent } from "react";
 
 type AuthResponse = {
     error?: string;
+    user?: { role: "member" | "staff" | "admin" };
 };
