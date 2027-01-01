@@ -69,5 +69,13 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
         <Link className="workspace-brand" href="/">LITERA</Link>
         <Link href="/">Kembali ke beranda</Link>
       </header>
+      <section className="auth-card">
+        <p className="workspace-eyebrow">LITERA DIGITAL LIBRARY</p>
+        <h1>{isRegister ? "Buat akun anggota" : "Selamat datang kembali"}</h1>
+        <p className="auth-intro">
+          {isRegister
+            ? "Daftar untuk menjelajahi koleksi dan mengelola aktivitas membaca Anda."
+            : "Masuk untuk melanjutkan perjalanan membaca Anda."}
+        </p>
     }
 }
