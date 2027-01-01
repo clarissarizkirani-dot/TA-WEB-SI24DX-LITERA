@@ -28,5 +28,8 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
       setError("Konfirmasi kata sandi belum sama.");
       return;
     }
+
+     setSubmitting(true);
+    try {
     }
 }
