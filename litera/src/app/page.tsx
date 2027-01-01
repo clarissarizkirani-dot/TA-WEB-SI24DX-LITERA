@@ -8,4 +8,5 @@ const categories = [
   ["Fiksi & Sastra", "▤"],
   ["Pendidikan", "◆"],
   ["Sains & Teknologi", "⚗"],
+  ["Kesehatan", "♥"],
 ]
