@@ -155,6 +155,7 @@ export default function KatalogPage() {
           <article className="book-detail catalog-detail-panel" id="detail-buku">
             <Image
               className="catalog-art detail-cover"
+              src={`/images/books/${selectedBook.cover}.svg`}
             />
       </main>
     )
