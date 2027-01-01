@@ -23,5 +23,10 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
     async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError("");
+
+     if (isRegister && password !== confirmPassword) {
+      setError("Konfirmasi kata sandi belum sama.");
+      return;
+    }
     }
 }
