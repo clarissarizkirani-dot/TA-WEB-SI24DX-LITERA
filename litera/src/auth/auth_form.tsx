@@ -41,5 +41,12 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
           ),
         },
       );
+      const data = (await response.json()) as AuthResponse;
+
+      if (!response.ok || !data.user) {
+        setError(data.error ?? "Permintaan tidak berhasil. Silakan coba lagi.");
+        return;
+      }
+
     }
 }
