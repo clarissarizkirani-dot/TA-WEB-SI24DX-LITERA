@@ -15,4 +15,5 @@ const categories = [
   ["Sosial & Politik", "♟"],
   ["Sejarah", "⚘"],
   ["Agama", "✧"],
+  ["Bahasa & Linguistik", "◎"],
 ]
