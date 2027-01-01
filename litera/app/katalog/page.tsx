@@ -153,9 +153,9 @@ export default function KatalogPage() {
             )}
             {selectedBook && (
           <article className="book-detail catalog-detail-panel" id="detail-buku">
-            <Image>
-              
-            </Image>
+            <Image
+              className="catalog-art detail-cover"
+            />
       </main>
     )
    } 
