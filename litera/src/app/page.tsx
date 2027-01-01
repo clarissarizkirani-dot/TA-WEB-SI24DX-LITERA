@@ -22,5 +22,6 @@ const categories = [
 const benefits = [
   ["▤", "Koleksi Terorganisir", "Akses ribuan buku dalam berbagai kategori."],
   ["▦", "Reservasi Buku Mudah", "Pesan buku favorit Anda kapan saja."],
+  ["⬟", "Koleksi Transparan", "Pantau ketersediaan buku secara real-time."],
 
 ]
