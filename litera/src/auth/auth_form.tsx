@@ -32,5 +32,7 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
      setSubmitting(true);
     try {
         const response = await fetch(
+             `/api/v1/auth/${isRegister ? "register" : "login"}`,
+        {
     }
 }
