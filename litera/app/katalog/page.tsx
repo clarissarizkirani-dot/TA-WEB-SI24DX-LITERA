@@ -171,6 +171,8 @@ export default function KatalogPage() {
               </button>
               <span className="catalog-category">{selectedBook.category}</span>
               <h2>{selectedBook.title}</h2>
+              <p className="detail-author">Oleh {selectedBook.author}</p>
+
              </div>
       </main>
     )
