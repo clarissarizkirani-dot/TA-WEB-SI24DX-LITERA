@@ -144,7 +144,7 @@ export default function KatalogPage() {
           <p className="workspace-message workspace-error">{error}</p>
         ) : books.length ? (
           <div className="catalog-grid">
-            
+            {books.map((book) => (
           </div>
       </main>
     )
