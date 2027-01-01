@@ -156,7 +156,14 @@ export default function KatalogPage() {
             <Image
               className="catalog-art detail-cover"
               src={`/images/books/${selectedBook.cover}.svg`}
+              alt={`Sampul buku ${selectedBook.title}`}
+              width={240}
+              height={320}
+              unoptimized
             />
+             <div className="detail-copy">
+              
+             </div>
       </main>
     )
    } 
