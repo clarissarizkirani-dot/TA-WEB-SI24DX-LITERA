@@ -170,7 +170,7 @@ export default function KatalogPage() {
                 Tutup detail
               </button>
               <span className="catalog-category">{selectedBook.category}</span>
-
+              <h2>{selectedBook.title}</h2>
              </div>
       </main>
     )
