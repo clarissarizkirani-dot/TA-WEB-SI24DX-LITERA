@@ -143,6 +143,9 @@ export default function KatalogPage() {
         ) : error ? (
           <p className="workspace-message workspace-error">{error}</p>
         ) : books.length ? (
+          <div className="catalog-grid">
+            
+          </div>
       </main>
     )
    } 
