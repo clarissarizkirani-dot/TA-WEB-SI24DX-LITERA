@@ -162,7 +162,8 @@ export default function KatalogPage() {
               unoptimized
             />
              <div className="detail-copy">
-              
+              <button
+              ></button>
              </div>
       </main>
     )
