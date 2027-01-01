@@ -6,4 +6,5 @@ export type Book = {
     tags?: string[]
     cover: string;
     featured?: boolean;
+    badge?: string;
 }
