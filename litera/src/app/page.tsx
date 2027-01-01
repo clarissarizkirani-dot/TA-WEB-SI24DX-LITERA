@@ -20,5 +20,6 @@ const categories = [
 ]
 
 const benefits = [
-  
+  ["▤", "Koleksi Terorganisir", "Akses ribuan buku dalam berbagai kategori."],
+
 ]
