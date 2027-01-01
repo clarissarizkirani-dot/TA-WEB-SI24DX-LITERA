@@ -13,4 +13,5 @@ type AuthResponse = {
 export function AuthForm({ mode }: { mode: "login" | "register" }) {
     const router = useRouter();
     const isRegister = mode === "register";
+    const [name, setName] = useState("");
 }
