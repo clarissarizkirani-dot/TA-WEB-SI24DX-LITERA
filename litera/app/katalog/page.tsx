@@ -152,6 +152,8 @@ export default function KatalogPage() {
           <p className="workspace-message">Buku tidak ditemukan. Coba kata kunci lain.</p>
             )}
             {selectedBook && (
+          <article className="book-detail catalog-detail-panel" id="detail-buku">
+
       </main>
     )
    } 
