@@ -18,3 +18,7 @@ const categories = [
   ["Bahasa & Linguistik", "◎"],
    ["Lainnya", "•••"],
 ]
+
+const benefits = [
+  
+]
