@@ -8,3 +8,8 @@ type AuthResponse = {
     error?: string;
     user?: { role: "member" | "staff" | "admin" };
 };
+
+
+export function AuthForm({ mode }: { mode: "login" | "register" }) {
+    
+}
