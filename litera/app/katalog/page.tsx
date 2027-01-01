@@ -145,6 +145,8 @@ export default function KatalogPage() {
         ) : books.length ? (
           <div className="catalog-grid">
             {books.map((book) => (
+              <CatalogCard book={book} key={book.id} onSelect={setSelectedBook} />
+            ))}
           </div>
       </main>
     )
